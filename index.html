@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>English Seekho 🇵🇰 - Urdu Se English Seekho</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<h1>📚 ENGLISH SEEKHO</h1>
+<p>Urdu Se English - Aasan, Mazedar, 100% Free!</p>
+</header>
+
+<div class="hero">
+<h2>Roz <span>10 Minute</span><br>English Seekho!</h2>
+<p>Ghar, School, Bazar - Har jagah English bolo confidence se!</p>
+<div class="stats">
+<div><b id="learnedCount">0</b><br>Seekha</div>
+<div><b id="streak">🔥 1</b><br>Day Streak</div>
+<div><b id="quizScore">0</b><br>Quiz Score</div>
+</div>
+</div>
+
+<div class="container">
+
+<div class="card highlight">
+<h3>⭐ Aaj Ka Jumla</h3>
+<p id="todayUrdu" style="font-size:22px;font-weight:800">Mujhe bhook lagi hai.</p>
+<p id="todayEng" style="font-size:20px;color:#00f5d4">I am hungry.</p>
+<button class="btn btn-yellow" onclick="speakText(document.getElementById('todayEng').innerText)">🔊 Bol Ke Suno</button>
+<button class="btn btn-pink" onclick="nextSentence()">⏭️ Agla Jumla</button>
+</div>
+
+<div class="card">
+<h3>📂 Topic Select Karo</h3>
+<div class="cat-btns">
+<button onclick="showCategory('ghar')" class="cat active" id="btn-ghar">🏠 Ghar</button>
+<button onclick="showCategory('school')" class="cat" id="btn-school">🎓 School</button>
+<button onclick="showCategory('bazar')" class="cat" id="btn-bazar">🛒 Bazar</button>
+<button onclick="showCategory('dosti')" class="cat" id="btn-dosti">🤝 Dosti</button>
+</div>
+<div id="sentenceList"></div>
+</div>
+
+<div class="card">
+<h3>📖 Word Of The Day</h3>
+<div class="word-box">
+<h2 id="wordEng">Beautiful</h2>
+<p id="wordUrdu">Khoobsurat - خوبصورت</p>
+<p id="wordExample">She is a beautiful girl.</p>
+<button class="btn btn-yellow" onclick="speakText(document.getElementById('wordEng').innerText)">🔊 Pronunciation Suno</button>
+<button class="btn btn-pink" onclick="nextWord()">⏭️ Naya Lafz</button>
+</div>
+</div>
+
+<div class="card">
+<h3>🧠 Quick Quiz - Khud Ko Test Karo</h3>
+<p id="quizQ">“Mujhe paani chahiye” ka English kya hoga?</p>
+<div id="quizOptions"></div>
+<h3 id="quizResult"></h3>
+<button class="btn btn-yellow" onclick="nextQuiz()" style="width:100%">Agla Sawal ➡️</button>
+</div>
+
+<div class="card">
+<h3>✍️ Apna Jumla Likho - Real Translator</h3>
+<p>Koi bhi jumla Roman Urdu me likho, uski English aa jayegi!</p>
+<input type="text" id="myUrdu" placeholder="Jaise: mujhe bhook lagi hai...">
+<button class="btn btn-pink" onclick="translateMy()" style="width:100%">Translate Karo</button>
+<h3 id="myResult" style="text-align:center;margin-top:12px;color:#00f5d4"></h3>
+<p style="text-align:center;font-size:12px;opacity:.6">Internet on rakho, Real Translator se hoga!</p>
+</div>
+
+</div>
+
+<footer>Made with ❤️ in Pakistan | English Seekho © 2026 | Roz Seekho, Roz Aage Barho!</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
